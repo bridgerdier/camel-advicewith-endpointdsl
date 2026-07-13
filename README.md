@@ -89,4 +89,4 @@ Process finished with exit code 1
 
 When a `logXml=false` parameter gets added to the `adviceWith` call in [TestcontainersConfiguration](src/test/java/com/example/cameladvicewithendpointdsl/TestcontainersConfiguration.java#L33), the CamelContext starts without issues.
 
-The cause seems to be that the ModelToXmlDumper causes the `EndpointBuilder` to mutate into a URI String of the form "aws2S3:dynamic-bucket?hash=1f2e3d4c" which cannot be properly resolved later, resulting in a fallback to the default `S3Client`.
+The cause seems to be that the ModelToXmlDumper forces the `EndpointBuilder` to mutate into a URI String of the form "aws2-s3://dynamic-bucket?hash=20810451" which cannot be properly resolved later, resulting in a fallback to the default `S3Client`.

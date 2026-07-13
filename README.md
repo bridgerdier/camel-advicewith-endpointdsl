@@ -1,6 +1,6 @@
 # Example for Camel AdviceWith problem
 
-This project contains a route that uses `aws2S3` endpoints with two different `S3Client` implementations.
+This project contains a route that uses `aws2S3` endpoints with two different `S3Client` implementations using Endpoint DSL for type-safety.
 
 When running the [Test main()](src/test/java/com/example/cameladvicewithendpointdsl/TestCamelAdvicewithEndpointdslApplication.java#L7), starting Camel fails:
 ```

@@ -2,7 +2,7 @@
 
 This project contains a route that uses `aws2S3` endpoints with two different `S3Client` implementations.
 
-When running the [Test main()](src/test/java/com/example/cameladvicewithendpointdsl/TestCamelAdvicewithEndpointdslApplication.java#L5), starting Camel fails:
+When running the [Test main()](src/test/java/com/example/cameladvicewithendpointdsl/TestCamelAdvicewithEndpointdslApplication.java#L7), starting Camel fails:
 ```
 2026-07-13T13:34:00.853+02:00  WARN 669556 --- [camel-advicewith-endpointdsl] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.apache.camel.FailedToCreateRouteException: Failed to create route: main-route at: >>> to[aws2-s3://dynamic-bucket?hash=20810451] <<< in route: Route(main-route)[From[platform-http:///trigger] -> [Log[mai... because: Failed to resolve endpoint: aws2-s3://dynamic-bucket?hash=20810451 due to: useDefaultCredentialsProvider is set to false, useProfileCredentialsProvider is set to false, useSessionCredentials is set to false, AmazonS3Client or accessKey and secretKey must be specified
 2026-07-13T13:34:00.854+02:00  INFO 669556 --- [camel-advicewith-endpointdsl] [           main] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
